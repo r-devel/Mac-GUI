@@ -126,10 +126,10 @@
 "At User Level" = "Au niveau Utilisateur";
 
 /* From: RController.m (toolbar) */
-"Authentication" = "Autentification";
+"Authentication" = "Authentification";
 
 /* From: RController.m (toolbar) */
-"Authorize R to run system commands as root" = "Autorise R d'effectuer des commandes système en super-utilisateur (root)";
+"Authorize R to run system commands as root" = "Autoriser R à effectuer des commandes système en mode super-utilisateur (root)";
 
 /* (EditorPrefPane) Entry = "229.title"; Class = "NSButtonCell" */
 "Auto-save documents" = "Documents enregistrés automatiquement";
@@ -145,7 +145,7 @@
 
 /* (MainMenu) Entry = "844.title"; Class = "NSMenuItem" */
 /* (MainMenu) Entry = "816.title"; Class = "NSMenu" */
-"Baseline" = "Ligne de Base";
+"Baseline" = "Ligne de base";
 
 /* (MainMenu) Entry = "830.title"; Class = "NSMenuItem" */
 "Bigger" = "Plus grand";
@@ -224,7 +224,7 @@
 "Cancels object editing without passing data back to R and closes the editor window" = "Annule la modification de l'objet sans rendre les données à R et ferme la fenêtre de l'éditeur";
 
 /* From: RDocumentWinCtrl.m (goHelpSearch) */
-"Cannot determine package for the topic." = "Impossible de déterminer un package pour le thème.";
+"Cannot determine package for the topic." = "Impossible de trouver un package pour le sujet.";
 
 /* From: DataManager.m (showHelp)
    From: HelpManager.m (showHelpUsingFile)
@@ -233,7 +233,7 @@
 "Cannot start HTML help server." = "Impossible de démarrer le serveur d'aide HTML.";
 
 /* From: main.m (sheetDidEnd) */
-"Cannot start R" = "R ne peux démarrer";
+"Cannot start R" = "R ne peut démarrer";
 
 /* (MainMenu) Entry = "829.title"; Class = "NSMenuItem" */
 "Center" = "Centrer";
@@ -308,7 +308,7 @@
 "Close" = "Fermer";
 
 /* (MainMenu) Entry = "1577.ibShadowedToolTip"; Class = "NSButton" */
-"Close Find Panel (⎋)" = "Fermer le panel de recherche (⎋)";
+"Close Find Panel (⎋)" = "Fermer le panneau de recherche (⎋)";
 
 /* From: RController.m (didCloseAll) */
 "Closing R session" = "Fermeture de la session R";
@@ -333,7 +333,7 @@
 "Comment-out" = "Ajouter un commentaire";
 
 /* (MainMenu) Entry = "1013.title"; Class = "NSMenuItem" */
-"Complete" = "Compléter";
+"Complete" = "Terminer";
 
 /* (RConsole) Entry = "5.title"; Class = "NSWindow" */
 "Console" = "Console";
@@ -355,13 +355,13 @@
 "Copy as CSV" = "Copier en tant que CSV";
 
 /* From: RDocument.m (reinterpretInEncoding) */
-"Couldn't reinterpret the text by using the encoding" = "Impossible de réinterprêter le texte avec cet encodage";
+"Couldn't reinterpret the text by using the encoding" = "Impossible de réinterpréter le texte avec cet encodage";
 
 /* From: RDocument.m (revertToContentsOfURL) */
-"Couldn't revert to saved document" = "Impossible de revenir au document sauvegardé";
+"Couldn't revert to saved document" = "Impossible de restituer le document sauvegardé";
 
 /* From: RController.m (toolbar) */
-"Create a new, empty document in the editor" = "Crée un nouveau document vide dans l'editeur";
+"Create a new, empty document in the editor" = "Créer un nouveau document vide dans l'editeur";
 
 /* (SyntaxColorsPrefPane) Entry = "127.title"; Class = "NSTextFieldCell" */
 "Current Line" = "Ligne Actuelle";
@@ -377,7 +377,7 @@
 "Cursor" = "Curseur";
 
 /* (MainMenu) Entry = "1503.placeholderString"; Class = "NSTextFieldCell" */
-"Custom Repository URL" = "URL de dépot personnalisé";
+"Custom Repository URL" = "URL de dépôt personnalisé";
 
 /* (SelectEncodingsPanel) Entry = "5.title"; Class = "NSWindow" */
 "Customize Encodings List" = "Personnaliser la liste des encodages";
@@ -429,22 +429,22 @@
 "Description" = "Description";
 
 /* (MiscPrefPane) Entry = "132.title"; Class = "NSTextFieldCell" */
-"Directory:" = "Répertoire :";
+"Directory:" = "Répertoire :";
 
 /* From: PackageInstaller.m (checkOptions) */
-"Do you want me to remember the mirror you selected for future sessions?" = "Souhaitez-vous que je me souvienne de site mirror pour des sessions futures ?";
+"Do you want me to remember the mirror you selected for future sessions?" = "Souhaitez-vous que je me souvienne de site mirror sélectionné pour des sessions futures ?";
 
 /* From: RController.m (didCloseAll) */
-"Don't Save" = "Ne pas sauver";
+"Don't Save" = "Ne pas sauvegarder";
 
 /* (MainMenu) Entry = "502.ibShadowedToolTip"; Class = "NSScrollView" */
-"Double click to load data in the R workspace. " = "Double click pour charger les données dans l'espace de travail. ";
+"Double click to load data in the R workspace. " = "Double cliquer pour charger les données dans l'espace de travail de R. ";
 
 /* (MainMenu) Entry = "577.ibShadowedToolTip"; Class = "NSButton" */
-"Downloads Selected Packages And Installs In Selected Location (↩)." = "Télécharge les Packages sélectionnés et les installe à l'endroit sélectionné (↩).";
+"Downloads Selected Packages And Installs In Selected Location (↩)." = "Télécharge les Packages sélectionnés et les installe à l'endroit choisi (↩).";
 
 /* (MiscPrefPane) Entry = "17.title"; Class = "NSBox" */
-"Drag & drop action during R start-up" = "Déplacement & Pose lors du Démarrage de R";
+"Drag & drop action during R start-up" = "Action déplacer relâcher lors du démarrage de R";
 
 /* (RDocument) Entry = "110.title"; Class = "NSMenuItem" */
 "EUC (jp)" = "EUC (jp)";
@@ -482,7 +482,7 @@
 
 /* From: RController.m (applicationDidFinishLaunching)
    From: RController.m (windowDidExitFullScreen) */
-"Enter Full Screen" = "Enter Full Screen";
+"Enter Full Screen" = "Passer en mode plein écran";
 
 /* From: RController.m (sheetDidEnd)
    From: RDocument.m (convertRd2PDF) */
@@ -503,7 +503,7 @@
 "External Editor" = "Editeur Externe";
 
 /* (EditorPrefPane) Entry = "37.title"; Class = "NSBox" */
-"External editor settings" = "Réglages de l'Editeur Externe";
+"External editor settings" = "Paramètres de l'éditeur externe";
 
 /* From: RDocument.m (insertRdFunctionTemplate) */
 "FUNCTION_NAME" = "FUNCTION_NAME";
@@ -548,7 +548,7 @@
 "Font" = "Police";
 
 /* From: RController.m (toolbar) */
-"Font Size" = "Taille Police";
+"Font Size" = "Taille de la Police";
 
 /* (MainMenu) Entry = "1497.title"; Class = "NSTextFieldCell" */
 "Font Size:" = "Taille de la police :";
@@ -561,7 +561,7 @@
 "Format" = "Format";
 
 /* (MainMenu) Entry = "1752.title"; Class = "NSMenuItem" */
-"Format Source Code" = "Format Source Code";
+"Format Source Code" = "Formater le Code Source";
 
 /* From: RDocumentWinCtrl.m (tidyRCode) */
 "Formatting…" = "Formatage…";
@@ -580,10 +580,10 @@
 "Fwd >" = "Avancer >";
 
 /* (MainMenu) Entry = "1505.title"; Class = "NSButtonCell" */
-"Get List" = "Acquérir Liste";
+"Get List" = "Obtenir une Liste";
 
 /* (MainMenu) Entry = "317.title"; Class = "NSMenuItem" */
-"Get Working Directory" = "Acquérir Répertoire de Travail";
+"Get Working Directory" = "Obtenir le Répertoire de Travail";
 
 /* (MainMenu) Entry = "1049.title"; Class = "NSMenuItem" */
 "Go To Line…" = "Aller à la ligne…";
@@ -592,7 +592,7 @@
 "Go to line:" = "Aller à la ligne :";
 
 /* (RDocument) Entry = "153.title"; Class = "NSMenuItem" */
-"HTML Preview" = "Insert Function Rd Template";
+"HTML Preview" = "Aperçu HTML";
 
 /* From: DataManager.m (showHelp)
    From: HelpManager.m (showHelpUsingFile)
@@ -650,13 +650,13 @@
 "Indent new lines" = "Indenter les nouvelles lignes";
 
 /* (MiscPrefPane) Entry = "34.title"; Class = "NSBox" */
-"Initial working directory" = "Répertoire de Travail Initial";
+"Initial working directory" = "Répertoire de travail Initial";
 
 /* (RDocument) Entry = "165.title"; Class = "NSMenuItem" */
-"Insert Data Rd Template" = "Insert Data Rd Template";
+"Insert Data Rd Template" = "Insérer modèle Data Rd";
 
 /* (RDocument) Entry = "164.title"; Class = "NSMenuItem" */
-"Insert Function Rd Template" = "Insert Function Rd Template";
+"Insert Function Rd Template" = "Insérer Modèle Function Rd";
 
 /* (MainMenu) Entry = "1510.title"; Class = "NSButtonCell" */
 "Install Dependencies" = "Installer les dépendances";
@@ -666,20 +666,20 @@
 
 /* From: PackageInstaller.m (setURL) */
 /* (MainMenu) Entry = "1508.title"; Class = "NSButtonCell" */
-"Install Selected" = "Installer les elements sélectionnés";
+"Install Selected" = "Installer les éléments sélectionnés";
 
 /* (MainMenu) Entry = "548.headerCell.title"; Class = "NSTableColumn" */
 "Installed Version" = "Version Installée";
 
 /* From: PackageInstaller.m (setURL) */
-"Install…" = "Installer…";
+"Install…" = "Installation…";
 
 /* From: RController.m (toolbar) */
 "Interrupt current R computation" = "Interrompre le calcul courant de R";
 
 /* From: PackageInstaller.m (reloadURL)
    From: PackageInstaller.m (updateAll) */
-"Invalid Repository URL" = "URL de dépôt invalide";
+"Invalid Repository URL" = "URL incorrecte du dépôt";
 
 /* (MainMenu) Entry = "815.title"; Class = "NSMenuItem" */
 "Italic" = "Italique";
@@ -737,13 +737,13 @@
 "Load Data" = "Charger les données";
 
 /* (MainMenu) Entry = "247.title"; Class = "NSMenuItem" */
-"Load Default Workspace" = "Charger Espace de Travail";
+"Load Default Workspace" = "Charger l'Espace de Travail par défaut";
 
 /* (MainMenu) Entry = "1493.title"; Class = "NSButtonCell" */
-"Load History" = "Charger Historique";
+"Load History" = "Charger l'Historique";
 
 /* (MainMenu) Entry = "250.title"; Class = "NSMenuItem" */
-"Load Workspace File…" = "Charger fichier d'Espace de Travail…";
+"Load Workspace File…" = "Chargement du Fichier de l'Espace de travail…";
 
 /* (MainMenu) Entry = "1492.title"; Class = "NSTextFieldCell" */
 "Loading R ..." = "Chargement de R …";
@@ -752,10 +752,10 @@
 "Local Binary Package" = "Package Binaire Local";
 
 /* (MainMenu) Entry = "595.title"; Class = "NSMenuItem" */
-"Local Package Directory" = "Répertoire Local de Package";
+"Local Package Directory" = "Répertoire du Package Local";
 
 /* (MainMenu) Entry = "597.title"; Class = "NSMenuItem" */
-"Local Source Package" = "Sourcer Package Local";
+"Local Source Package" = "Package Source Local";
 
 /* (QuartzPrefPane) Entry = "117.title"; Class = "NSTextFieldCell" */
 "Location:" = "Localisation :";
@@ -764,13 +764,13 @@
 "Loosen" = "Relaché";
 
 /* (MainMenu) Entry = "821.title"; Class = "NSMenuItem" */
-"Lower" = "Plus Bas";
+"Lower" = "Plus bas";
 
 /* (RDocument) Entry = "105.title"; Class = "NSMenuItem" */
 "MacRoman" = "MacRoman";
 
 /* (MainMenu) Entry = "1083.title"; Class = "NSMenuItem" */
-"Main R Help Page" = "Page Principale d'aide";
+"Main R Help Page" = "Page d'accueil de l'aide de R";
 
 /* (MainMenu) Entry = "29.title"; Class = "NSMenu" */
 "MainMenu" = "Menu Principal";
@@ -787,7 +787,7 @@
 "Menu" = "Menu";
 
 /* (MainMenu) Entry = "23.title"; Class = "NSMenuItem" */
-"Minimize" = "Placer dans le Dock";
+"Minimize" = "Minimiser";
 
 /* (MainMenu) Entry = "318.title"; Class = "NSMenuItem" */
 /* (MainMenu) Entry = "319.title"; Class = "NSMenu" */
@@ -861,32 +861,32 @@
 "Ok" = "Ok";
 
 /* (MainMenu) Entry = "220.title"; Class = "NSMenuItem" */
-"Open Document..." = "Ouvrir Document…";
+"Open Document..." = "Ouvrir un Document…";
 
 /* From: RController.m (toolbar) */
 "Open In Editor" = "Ouvrir dans Éditeur";
 
 /* (Vignettes) Entry = "63.title"; Class = "NSButtonCell" */
-"Open PDF" = "Ouvrir PDF";
+"Open PDF" = "Ouvrir un PDF";
 
 /* (MainMenu) Entry = "124.title"; Class = "NSMenuItem" */
 /* (MainMenu) Entry = "125.title"; Class = "NSMenu" */
-"Open Recent" = "Ouvrir l’élément récent";
+"Open Recent" = "Ouvrir un document récent";
 
 /* (Vignettes) Entry = "64.title"; Class = "NSButtonCell" */
-"Open Source" = "Ouvrir Source";
+"Open Source" = "Ouvrir la Source";
 
 /* From: RController.m (toolbar) */
-"Open a new Quartz device window" = "Ouvrir une nouvelle Fenêtre Graphique (Quartz)";
+"Open a new Quartz device window" = "Ouvrir une nouvelle fenêtre graphique Quartz";
 
 /* From: RController.m (toolbar) */
-"Open document in editor" = "Ouvrir document avec l'éditeur";
+"Open document in editor" = "Ouvrir un document dans l'éditeur";
 
 /* (MiscPrefPane) Entry = "18.title"; Class = "NSButtonCell" */
-"Open file in editor" = "Ouvrir Fichier dans éditeur";
+"Open file in editor" = "Ouvrir le fichier dans l'éditeur";
 
 /* (MainMenu) Entry = "1107.title"; Class = "NSMenuItem" */
-"Other Directory URL" = "Adresse d'un autre répertoire";
+"Other Directory URL" = "URL d'un autre répertoire";
 
 /* (MainMenu) Entry = "1109.title"; Class = "NSMenuItem" */
 "Other Repository" = "Autre Dépôt";
@@ -899,7 +899,7 @@
 "OtherViews" = "Autres Vues";
 
 /* (QuartzPrefPane) Entry = "111.title"; Class = "NSButtonCell" */
-"Override R Quartz width/height parameters" = "Remplacer les paramètres de largeur/hauteur de R Quartz";
+"Override R Quartz width/height parameters" = "Remplacer les paramètres largeur/hauteur de R Quartz";
 
 /* (RDocument) Entry = "159.title"; Class = "NSMenuItem" */
 "PDF Preview" = "Aperçu PDF";
@@ -966,14 +966,14 @@
 "Paste Style" = "Coller Style";
 
 /* From: PackageInstaller.m (reloadURL) */
-"Please consult  R Console output for details." = "Merci de consulter la Console R pour plus de détails.";
+"Please consult  R Console output for details." = "Voir la Console R pour plus de détails.";
 
 /* From: PackageInstaller.m (reloadURL)
    From: PackageInstaller.m (updateAll) */
-"Please specify a valid URL first." = "S'il vous plait, spécifiez d'abord une adresse URL valide.";
+"Please specify a valid URL first." = "Veuillez spécifier d'abord une URL valide.";
 
 /* Editor preference group */
-"PrefG-Editor" = "Editeur";
+"PrefG-Editor" = "Éditeur de source";
 
 /* General preference group */
 "PrefG-General" = "Générales";
@@ -1045,14 +1045,14 @@
 "R File to Source" = "Sourcer Fichier R";
 
 /* From: RController.m (sourceOrLoadFile) */
-"R File to Source/Load" = "Sourcer/Charger Fichier R";
+"R File to Source/Load" = "Sourcer/Charger le Fichier R";
 
 /* (MainMenu) Entry = "332.title"; Class = "NSMenuItem" */
 "R For Mac OS X FAQ" = "FAQ R pour Mac OS X";
 
 /* (MainMenu) Entry = "111.title"; Class = "NSMenuItem" */
 /* (MainMenu) Entry = "728.title"; Class = "NSWindow" */
-"R Help" = "Aide R";
+"R Help" = "Aide de R";
 
 /* From: RController.m (handleShowMessage) */
 "R Message" = "Message R";
@@ -1064,13 +1064,13 @@
 "R Package Manager" = "Gestionnaire de Package R";
 
 /* (MainMenu) Entry = "662.title"; Class = "NSWindow" */
-"R Workspace Browser" = "Explorateur de l'Espace de Travail de R";
+"R Workspace Browser" = "Explorateur de l'Espace de Travail R";
 
 /* (MainMenu) Entry = "1081.title"; Class = "NSMenuItem" */
 "R for Mac OS X FAQ" = "FAQ R pour Mac OS X";
 
 /* (MiscPrefPane) Entry = "137.title"; Class = "NSTextFieldCell" */
-"R history file:" = "Fichier Historique R :";
+"R history file:" = "Fichier historique R :";
 
 /* (EditorPrefPane) Entry = "165.title"; Class = "NSButtonCell" */
 /* (EditorPrefPane) Entry = "164.title"; Class = "NSButtonCell" */
@@ -1090,7 +1090,7 @@
 
 /* From: RDocument.m (checkRdDocumentWithFilePath)
    From: RDocument.m (convertRd2PDF) */
-"Rd file" = "Rd file";
+"Rd file" = "fichier Rd";
 
 /* From: RDocument.m (convertRd2HTML) */
 "Rd → HTML…" = "Rd → HTML…";
@@ -1099,20 +1099,20 @@
 "Rd → PDF…" = "Rd → PDF…";
 
 /* (MiscPrefPane) Entry = "140.title"; Class = "NSButtonCell" */
-"Read history file on startup" = "Lire l'Historique au démarrage";
+"Read history file on startup" = "Lire le fichier historique au démarrage";
 
 /* (MainMenu) Entry = "173.title"; Class = "NSMenuItem" */
-"Redo" = "Rétablir";
+"Redo" = "Refaire";
 
 /* From: WSBrowser.m (toolbar) */
-"Refresh" = "Mise à jour";
+"Refresh" = "Rafraîchir";
 
 /* (MainMenu) Entry = "1500.title"; Class = "NSButtonCell" */
 /* (MainMenu) Entry = "1678.title"; Class = "NSButtonCell" */
 "Refresh List" = "Rafraîchir la liste";
 
 /* From: WSBrowser.m (toolbar) */
-"Refresh Objects List" = "Mise à jour de la liste des objets";
+"Refresh Objects List" = "Rafraîchir la liste des objets";
 
 /* (MainMenu) Entry = "1644.title"; Class = "NSMenuItem" */
 /* (MainMenu) Entry = "1645.title"; Class = "NSMenu" */
@@ -1624,7 +1624,7 @@
 "Transparency :" = "Transparence :";
 
 /* (EncodingPopupView) Entry = "60.ibShadowedToolTip"; Class = "NSPopUpButton" */
-"Encoding to use if there is no encoding specified with the file." = "Codage à utiliser si aucun codage n’est spécifié avec le fichier.";
+"Encoding to use if there is no encoding specified with the file." = "Encodage à utiliser si aucun encodage n’est spécifié pour le fichier.";
 
 /* (ColorsPrefPane) Entry = "75.title"; Class = "NSTextFieldCell" */
 "Stderr" = "Stderr";
