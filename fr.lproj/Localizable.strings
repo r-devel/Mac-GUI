@@ -141,7 +141,7 @@
 "Background" = "Fond";
 
 /* (MainMenu) Entry = "1657.title"; Class = "NSMenuItem" */
-"Balanced Brackets" = "Parenthèses couplées";
+"Balanced Brackets" = "Parenthèses appairées";
 
 /* (MainMenu) Entry = "844.title"; Class = "NSMenuItem" */
 /* (MainMenu) Entry = "816.title"; Class = "NSMenu" */
@@ -169,7 +169,7 @@
 "Bottom Right" = "En Bas à Droite";
 
 /* (QuartzPrefPane) Entry = "45.title"; Class = "NSBox" */
-"Box" = "Box";
+"Box" = "Boîte";
 
 /* (MainMenu) Entry = "5.title"; Class = "NSMenuItem" */
 "Bring All to Front" = "Tout ramener au premier plan";
@@ -288,17 +288,17 @@
 "Clear" = "Effacer";
 
 /* (MainMenu) Entry = "1128.title"; Class = "NSMenuItem" */
-"Clear Console" = "Effacer Console";
+"Clear Console" = "Effacer la Console";
 
 /* (MainMenu) Entry = "1495.title"; Class = "NSButtonCell" */
-"Clear History" = "Effacer Historique";
+"Clear History" = "Effacer l'Historique";
 
 /* (MainMenu) Entry = "126.title"; Class = "NSMenuItem" */
-"Clear Menu" = "Effacer Menu";
+"Clear Menu" = "Effacer le Menu";
 
 /* From: RController.m (clearWorkSpace) */
 /* (MainMenu) Entry = "243.title"; Class = "NSMenuItem" */
-"Clear Workspace" = "Effacer Espace de Travail";
+"Clear Workspace" = "Effacer l'Espace de Travail";
 
 /* (SelectEncodingsPanel) Entry = "23.title"; Class = "NSButtonCell" */
 "Clear all" = "Tout supprimer";
@@ -339,7 +339,7 @@
 "Console" = "Console";
 
 /* From: RDocument.m (reinterpretInEncoding) */
-"Convertion Error" = "Erreur de Convestion";
+"Convertion Error" = "Erreur de Conversion";
 
 /* (MainMenu) Entry = "1729.title"; Class = "NSMenuItem" */
 /* (MainMenu) Entry = "157.title"; Class = "NSMenuItem" */
@@ -408,10 +408,10 @@
 "Default" = "Défaut";
 
 /* (MiscPrefPane) Entry = "106.title"; Class = "NSBox" */
-"Default CRAN mirror" = "Miroir CRAN par Défaut";
+"Default CRAN mirror" = "Miroir CRAN par défaut";
 
 /* (MiscPrefPane) Entry = "23.title"; Class = "NSBox" */
-"Default Library Paths" = "Chemins par Défaut pour les Librairies";
+"Default Library Paths" = "Chemins par défaut des bibliothèques";
 
 /* (SyntaxColorsPrefPane) Entry = "120.title"; Class = "NSButtonCell" */
 "Defaults" = "Défauts";
@@ -628,7 +628,7 @@
 "Highlight bracket pairs" = "Mettre en évidence les paires de parenthèses";
 
 /* (EditorPrefPane) Entry = "171.title"; Class = "NSButtonCell" */
-"Highlight current line" = "Mettre en évidence la ligne actuelle";
+"Highlight current line" = "Mettre en évidence la ligne courante";
 
 /* From: RController.m (toolbar) */
 /* (MiscPrefPane) Entry = "44.title"; Class = "NSBox" */
@@ -641,10 +641,10 @@
 "Identifier" = "Identificateur";
 
 /* (MainMenu) Entry = "1124.title"; Class = "NSButtonCell" */
-"In Other Location (Will Be Asked Upon Installation)" = "Dans un autre emplacement (Sera demandé pendant l'installation)";
+"In Other Location (Will Be Asked Upon Installation)" = "A un autre endroit (Sera demandé pendant l'installation)";
 
 /* (MainMenu) Entry = "1650.title"; Class = "NSMenuItem" */
-"Increase Indent" = "Aggrandir l'indentation";
+"Increase Indent" = "Augmenter l'indentation";
 
 /* (EditorPrefPane) Entry = "173.title"; Class = "NSButtonCell" */
 "Indent new lines" = "Indenter les nouvelles lignes";
@@ -697,7 +697,7 @@
 "Item 2" = "Item 2";
 
 /* (MainMenu) Entry = "1646.title"; Class = "NSMenuItem" */
-"Item 3" = "Item 3";
+"Item 3" = "Élément 3";
 
 /* (MainMenu) Entry = "155.title"; Class = "NSMenuItem" */
 "Jump to Selection" = "Aller à la Sélection";
